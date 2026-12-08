@@ -50,7 +50,6 @@ type schemaResourceModel struct {
 	Version            types.Int64            `tfsdk:"version"`
 	Reference          types.List             `tfsdk:"references"`
 	CompatibilityLevel types.String           `tfsdk:"compatibility_level"`
-	HardDelete         types.Bool             `tfsdk:"hard_delete"`
 	Normalize          types.Bool             `tfsdk:"normalize"`
 	HardDelete         types.Bool             `tfsdk:"hard_delete"`
 }
