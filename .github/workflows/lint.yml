@@ -67,7 +67,7 @@ jobs:
 
       - name: Actionlint (GitHub workflows)
         if: steps.changed.outputs.workflows_any_changed == 'true'
-        uses: devops-actions/actionlint@467e2ce19b2310e93c9ffa0b50fe31f86b5a7f23 # v0.1.10
+        uses: devops-actions/actionlint@1127887bc5b38beddaafc906b5f293430ef6d255 # v2.0.1
         with:
           shellcheck_opts: "-e SC2129 --severity=error"
 
