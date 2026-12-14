@@ -10,7 +10,7 @@ require (
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/hashicorp/terraform-plugin-log v0.10.0
 	github.com/hashicorp/terraform-plugin-testing v1.15.0
-	github.com/riferrei/srclient v0.7.2
+	github.com/riferrei/srclient v0.7.4
 	github.com/testcontainers/testcontainers-go/modules/redpanda v0.41.0
 )
 
