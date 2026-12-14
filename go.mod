@@ -1,6 +1,6 @@
 module github.com/cultureamp/terraform-provider-schemaregistry
 
-go 1.25.0
+go 1.27.5
 
 require (
 	github.com/hashicorp/terraform-plugin-docs v0.24.0
