@@ -5,11 +5,48 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.7.2] - 2026-12-15
+
+
+### <!-- 1 -->🐛 Bug Fixes
+- Fix(deps): renovate rollup — 18 updates by @pip-the-concierge[bot] in [#279](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/279)
 
 ### <!-- 7 -->⚙️ Miscellaneous Tasks
+- Ci: fix GoReleaser failing after semantic release by @dannydai-cultureamp in [#278](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/278)
+
+## New Contributors
+- @pip-the-concierge[bot] made their first contribution in [#279](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/279)
+
+## [1.7.1] - 2026-12-14
+
+
+### <!-- 1 -->🐛 Bug Fixes
+- Fix(deps): upgrade to Go 1.26 and patch vulnerable modules by @dannydai-cultureamp in [#238](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/238)
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+- Chore: chore(deps): add renovate.json by @cultureamp-renovate[bot] in [#237](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/237)
+- Chore: retag Backstage catalog entities to camp-foundations by @lsimoneau in [#236](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/236)
+
+## New Contributors
+- @dannydai-cultureamp made their first contribution in [#238](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/238)
+- @cultureamp-renovate[bot] made their first contribution in [#237](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/237)
+- @lsimoneau made their first contribution in [#236](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/236)
+
+## [1.7.0] - 2026-11-13
+
+
+### <!-- 0 -->🚀 Features
+- Feat: add normalize to schemaregistry_schema by @m-dwyer in [#235](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/235)
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+- Chore: add catalog info for schema registry provider by @m-dwyer in [#232](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/232)
+- Chore: Update team ownership to data-products by @m-dwyer in [#231](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/231)
+- Ci: allow re-releasing prior tags to fix assets by @dstrates in [#224](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/224)
+- Chore(release): update changelog by @github-actions[bot] in [#186](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/186)
 - Ci: run goreleaser directly instead of via go-semantic-release hook by @dstrates in [#222](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/222)
 
+## New Contributors
+- @m-dwyer made their first contribution in [#235](https://github.com/cultureamp/terraform-provider-schemaregistry/pull/235)
 
 ## [1.6.0] - 2026-05-05
 
