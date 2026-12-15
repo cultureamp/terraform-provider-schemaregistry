@@ -6,6 +6,9 @@ terraform.tfplan
 terraform.tfstate
 bin/
 dist/
+# Written by go-semantic-release in CI; GoReleaser refuses to release from a dirty tree.
+.semrel/
+.generated-go-semantic-release-changelog.md
 modules-dev/
 /pkg/
 website/.vagrant
