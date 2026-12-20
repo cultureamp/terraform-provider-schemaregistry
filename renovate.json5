@@ -1,4 +1,4 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "ignoreDeps": []
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["github>cultureamp/renovate-presets:all.json5"],
 }
