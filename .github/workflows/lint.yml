@@ -18,13 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@1af3b93b6815bc44a9784bd300feb67ff0d1eeb3 # v6.0.0
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           fetch-depth: 0
 
       - name: Get changed files
         id: changed
-        uses: tj-actions/changed-files@24d32ffd492484c1d75e0c0b894501ddb9d30d62 # v47.0.0
+        uses: tj-actions/changed-files@9426d40962ed5378910ee2e21d5f8c6fcbf2dd96 # v47.0.6
         with:
           since_last_remote_commit: true
           files_yaml: |
@@ -46,7 +46,7 @@ jobs:
 
       - name: Run Golang Lint
         if: steps.changed.outputs.go_any_changed == 'true'
-        uses: golangci/golangci-lint-action@e7fa5ac41e1cf5b7d48e45e42232ce7ada589601 # v9.1.0
+        uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
         with:
           version: latest
 
@@ -59,7 +59,7 @@ jobs:
 
       - name: Hadolint (Dockerfiles)
         if: steps.changed.outputs.docker_any_changed == 'true'
-        uses: jbergstroem/hadolint-gh-action@2b00b87f8a56783930b6a4749837d7c45c567ff2 # v1.13.0
+        uses: jbergstroem/hadolint-gh-action@d2f58da7f4f242dc0b6c5ef882ad4f8e871ba96b # v1.15.0
         with:
           dockerfile: ${{ steps.changed.outputs.docker_all_changed_files }}
           annotate: true
@@ -67,7 +67,7 @@ jobs:
 
       - name: Actionlint (GitHub workflows)
         if: steps.changed.outputs.workflows_any_changed == 'true'
-        uses: devops-actions/actionlint@467e2ce19b2310e93c9ffa0b50fe31f86b5a7f23 # v0.1.10
+        uses: devops-actions/actionlint@ec02b36684b2f574f1d219ad0a43b082e46bf3e4 # v0.1.13
         with:
           shellcheck_opts: "-e SC2129 --severity=error"
 
@@ -79,7 +79,7 @@ jobs:
           recursive: true
           formatter: stylish
 
-      - uses: terraform-linters/setup-tflint@4cb9feea73331a35b422df102992a03a44a3bb33 # v6.2.1
+      - uses: terraform-linters/setup-tflint@6ffdbaa3be476b3431f7275c26966ef32ff60337 # v6.3.2
         if: steps.changed.outputs.terraform_any_changed == 'true'
       - run: tflint --init
         if: steps.changed.outputs.terraform_any_changed == 'true'
