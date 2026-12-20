@@ -26,12 +26,12 @@ jobs:
           echo "branch=$BRANCH" >>"$GITHUB_ENV"
           echo "🔑  Branch to scan : $BRANCH"
       - name: Checkout code
-        uses: actions/checkout@1af3b93b6815bc44a9784bd300feb67ff0d1eeb3 # 6.0.0
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           ref: ${{ env.branch }}
           fetch-depth: 0
       - name: Secret Scanning
-        uses: trufflesecurity/trufflehog@821e8b9e5cdf8dc484dd23e06f78941fcf6b9191 # v3.91.2
+        uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71 # v3.100.1
         with:
           base: main
           head: ${{ env.branch }}
