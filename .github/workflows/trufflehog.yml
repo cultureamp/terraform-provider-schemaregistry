@@ -35,4 +35,4 @@ jobs:
         with:
           base: main
           head: ${{ env.branch }}
-          extra_args: --results=verified
+          extra_args: --no-verification --exclude-paths=.trufflehog-exclude
