@@ -30,9 +30,13 @@ jobs:
         with:
           ref: ${{ env.branch }}
           fetch-depth: 0
+      # TruffleHog scans a clone of the checkout, which has no local main, so pass a SHA
+      - name: Find where the branch left main
+        shell: bash
+        run: echo "base=$(git merge-base origin/main HEAD)" >>"$GITHUB_ENV"
       - name: Secret Scanning
         uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71 # v3.100.1
         with:
-          base: main
+          base: ${{ env.base }}
           head: ${{ env.branch }}
           extra_args: --no-verification --exclude-paths=.trufflehog-exclude
