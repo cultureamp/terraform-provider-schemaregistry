@@ -19,7 +19,6 @@ jobs:
     outputs:
       lint_any_changed: ${{ steps.changed-files.outputs.lint_any_changed }}
       app_any_changed: ${{ steps.changed-files.outputs.app_any_changed }}
-      any_changed: ${{ steps.changed-files.outputs.any_changed }}
 
     steps:
       - name: Checkout
@@ -51,10 +50,7 @@ jobs:
 
   secrets:
     name: Secrets
-    needs: [find-changed-files]
-    if: |
-      github.ref != 'refs/heads/main' &&
-      needs.find-changed-files.outputs.any_changed == 'true'
+    if: github.ref != 'refs/heads/main'
     uses: ./.github/workflows/trufflehog.yml
     secrets: inherit
     with:

@@ -1,0 +1,2 @@
+# Path regexes the TruffleHog branch scan skips. Lockfile hashes can look like tokens (e.g. Sentry)
+(^|/)go\.sum$
